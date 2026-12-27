@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jigline",
+  "version": "1.0.0",
+  "description": "Work on your product's requirements, architecture and tasks in Jigline, the board for building software with your own coding agent.",
+  "author": {
+    "name": "Jigline",
+    "url": "https://www.jigline.ai"
+  },
+  "homepage": "https://www.jigline.ai/install",
+  "repository": "https://github.com/jigline-ai/jigline-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["jigline", "requirements", "architecture", "tasks", "board"]
+}

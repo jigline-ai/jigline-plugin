@@ -1,0 +1,13 @@
+{
+  "name": "jigline",
+  "owner": {
+    "name": "Jigline"
+  },
+  "plugins": [
+    {
+      "name": "jigline",
+      "source": "./",
+      "description": "Work on your product's requirements, architecture and tasks in Jigline, the board for building software with your own coding agent."
+    }
+  ]
+}
